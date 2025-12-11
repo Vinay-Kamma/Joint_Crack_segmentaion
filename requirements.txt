@@ -1,0 +1,7 @@
+segment-anything 
+segmentation-models-pytorch 
+transformers 
+roboflow
+pytorch
+tqdm
+python-opencv
